@@ -1,0 +1,1 @@
+Help files can be found in the "Documents" folder. NOTICE: this program is a near identical transalation of the "Query Assisent" program. However, the query files used by this english version are not compatible.
